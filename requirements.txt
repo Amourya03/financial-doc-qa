@@ -1,0 +1,9 @@
+streamlit>=1.24.0
+pandas
+openpyxl
+pdfplumber
+langchain>=0.0.300
+ollama
+faiss-cpu
+python-dotenv
+tqdm

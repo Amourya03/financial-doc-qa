@@ -45,6 +45,7 @@ def parse_files(uploaded_files) -> Tuple[str, List[pd.DataFrame]]:
     Input: list of Streamlit UploadedFile objects
     Output: combined extracted text (string), list of DataFrames found
     """
+    # print("Total extracted characters:", sum(len(t) for t in all_texts))
     all_texts = []
     all_tables: List[pd.DataFrame] = []
     for f in uploaded_files:
